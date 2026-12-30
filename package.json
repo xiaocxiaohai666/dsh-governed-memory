@@ -34,10 +34,16 @@
     "LICENSE",
     "docs/DETAIL.md"
   ],
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/xiaocxiaohai666/dsh-governed-memory.git"
   },
-  "keywords": ["deepseek-harness", "dsh-plugin", "memory", "governance", "approval"]
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "memory",
+    "governance",
+    "approval"
+  ]
 }
