@@ -28,7 +28,6 @@ Add a config row to `cordis.patch.yml` (replace the paths with your own; **never
   config:
     directory: "<YOUR_GOVERNANCE_DIR>"
     nativeMode: true
-    nativeApproval: false
     ownerPanel: true
     projectContext: true
     nativeGlobalProjectionRoot: "<YOUR_UPSTREAM_MEMORY_GLOBAL_DIR>"
