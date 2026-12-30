@@ -77,6 +77,6 @@ This public package contains **no** machine-specific migration baselines, hash p
 
 ## License
 
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/versions/MITNC-1.0/LICENSE)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
 
-Licensed under **MIT + NO CLAUDE License (MITNC-1.0)** — see [LICENSE](LICENSE). This is a source-available license (not OSI open source): MIT-style rights for everyone except the Excluded Parties defined in Section 2.
+Licensed under **MIT + No Capture License (MITNC-1.1)** — see [LICENSE](LICENSE). This is a source-available license (not OSI open source): MIT-style rights for everyone except Excluded Parties defined by conduct in Section 2.
