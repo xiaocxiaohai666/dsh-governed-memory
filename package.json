@@ -1,0 +1,43 @@
+{
+  "name": "dsh-governed-memory",
+  "version": "1.0.0",
+  "description": "Governed long-term memory layer for DeepSeek Harness: propose, local human approval, append-only audit ledger, and approved-memory projection.",
+  "type": "module",
+  "main": "dsh-adapter.mjs",
+  "exports": {
+    ".": "./dsh-adapter.mjs",
+    "./package.json": "./package.json",
+    "./client": "./client.js"
+  },
+  "engines": {
+    "node": ">=20",
+    "dsh": "^0.4.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "files": [
+    "dsh-adapter.mjs",
+    "core.mjs",
+    "path-guard.mjs",
+    "global-projection.mjs",
+    "owner-inapp.mjs",
+    "config.schema.json",
+    "cordis.patch.yml",
+    "client.js",
+    "README.md",
+    "LICENSE",
+    "docs/DETAIL.md"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xiaocxiaohai666/dsh-governed-memory.git"
+  },
+  "keywords": ["deepseek-harness", "dsh-plugin", "memory", "governance", "approval"]
+}

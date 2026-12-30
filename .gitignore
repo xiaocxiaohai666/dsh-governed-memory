@@ -1,0 +1,6 @@
+node_modules/
+*.log
+governance/
+writer.lock
+owner-passkey.json
+.DS_Store

@@ -1,0 +1,41 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["directory", "workspaces"],
+  "properties": {
+    "directory": {
+      "type": "string",
+      "description": "Absolute local directory for the append-only governance ledger (events.jsonl)."
+    },
+    "workspaces": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "root"],
+        "properties": {
+          "id": { "type": "string" },
+          "root": { "type": "string" }
+        }
+      }
+    },
+    "nativeMode": { "type": "boolean", "default": true },
+    "nativeGlobalProjectionRoot": {
+      "type": "string",
+      "description": "Optional upstream memory store root where approved global Markdown pages and index.md are written."
+    },
+    "pathGuard": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["protectedWritePaths"],
+      "properties": {
+        "protectedWritePaths": { "type": "array", "items": { "type": "string" } },
+        "protectedReadPaths": { "type": "array", "items": { "type": "string" } },
+        "userHome": { "type": "string" }
+      }
+    },
+    "projectContext": { "type": "boolean", "default": false },
+    "ownerPanel": { "type": "boolean", "default": true }
+  }
+}

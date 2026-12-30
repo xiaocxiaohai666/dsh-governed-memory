@@ -1,0 +1,8 @@
+# Local candidate; installer supplies protected paths, native approval defaults OFF.
+- insert:
+    - id: dsh-governed-memory
+      name: dsh-governed-memory
+      config:
+        nativeMode: true
+        nativeApproval: false
+        nativeApprovalProbe: false
